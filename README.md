@@ -1,0 +1,1 @@
+MyDay is an open-source app created to support people in their daily lives by helping them stay organized and productive. It includes ChatGPT to provide guidance, suggestions, and helpful advice throughout the day. The entire project is publicly available, allowing anyone to use, study, modify, and contribute to it. MyDay was developed by Lucas Landim
